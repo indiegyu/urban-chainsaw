@@ -1,0 +1,68 @@
+{
+  "name": "Freelance Client CRM — 고객 관리 + 인보이스 추적",
+  "description": "Streamline your freelance business with this all-in-one Notion CRM. Effortlessly track client relationships, manage ongoing projects, and monitor invoice payment statuses in one aesthetic dashboard.",
+  "pages": [
+    "Dashboard Overview",
+    "Client Directory",
+    "Project Pipeline",
+    "Invoice & Revenue Tracker",
+    "Meeting Notes & Archive"
+  ],
+  "databases": [
+    {
+      "name": "Clients",
+      "properties": [
+        "Client Name",
+        "Company",
+        "Email",
+        "Status",
+        "Total Revenue",
+        "Linked Projects",
+        "Last Contact Date"
+      ]
+    },
+    {
+      "name": "Projects",
+      "properties": [
+        "Project Name",
+        "Client",
+        "Status",
+        "Deadline",
+        "Budget",
+        "Priority",
+        "Deliverables Link"
+      ]
+    },
+    {
+      "name": "Invoices",
+      "properties": [
+        "Invoice ID",
+        "Client",
+        "Project",
+        "Amount",
+        "Issue Date",
+        "Due Date",
+        "Payment Status"
+      ]
+    },
+    {
+      "name": "Interactions",
+      "properties": [
+        "Meeting Title",
+        "Client",
+        "Date",
+        "Notes & Action Items",
+        "Next Steps"
+      ]
+    }
+  ],
+  "price_usd": 9,
+  "tags": [
+    "Freelance CRM",
+    "Client Tracker",
+    "Invoice Management",
+    "Notion Template",
+    "Business Productivity",
+    "Korean Bilingual"
+  ]
+}

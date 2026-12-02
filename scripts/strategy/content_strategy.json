@@ -3,14 +3,16 @@
   "last_updated": "2026-11-30",
   "version": 37,
   "top_performing_formats": [
+    "Stop Buying Bad Prompts: Build a High-Ticket AI Prompt Engineering Agency from Scratch",
+    "The 2026 Faceless YouTube Blueprint: How to Automate $5k/Month Using Free AI Software",
+    "I Tested 10 AI 'Make Money' Tools for 30 Days (Exact Revenue Reveal & ROI Breakdown)",
     "The 2026 'Make Money Online' Blueprint: Building an Automated AI Micro-SaaS Without Writing Code",
     "Stop Using ChatGPT Wrong: 3 Advanced Prompt Frameworks That Built Me a $5,000/Mo Faceless Business",
     "I Tested 10 'AI Passive Income' Tools for 30 Days—Here’s the Exact Dollar Amount I Made",
     "X AI Tools That Pay $Y/Month",
     "How to Make $X with [Tool] in 2026",
     "I Tried X AI Side Hustles — Here's What Worked",
-    "The $0 AI Business Model Nobody Talks About",
-    "ChatGPT Made Me $X in One Week — Here's How"
+    "The $0 AI Business Model Nobody Talks About"
   ],
   "top_performing_topics": [
     "AI tools for passive income",
@@ -36,7 +38,15 @@
     "Passive Income Automation Checklist — PDF",
     "ChatGPT Side Hustle Playbook — 20 proven methods",
     "The Ultimate 2026 AI Prompt Engineering Vault (1,000+ tested prompts for marketing, coding, and faceless video scripts) - $27.00",
-    "Automated Faceless YouTube Channel Standard Operating Procedure (SOP) + Notion Tracker - $49.00"
+    "Automated Faceless YouTube Channel Standard Operating Procedure (SOP) + Notion Tracker - $49.00",
+    {
+      "title": "The 2026 Automated Faceless Channel Standard Operating Procedure (SOP) & Notion Tracker",
+      "price": 37.0
+    },
+    {
+      "title": "Mastering AI Side Hustles: 500+ Verified High-CPM Prompt Engineering Swipe File",
+      "price": 27.0
+    }
   ],
   "weekly_stats": {
     "total_videos": 0,
@@ -161,12 +171,16 @@
       "required_secrets": []
     }
   },
-  "last_expansion": "2026-11-17T15:34:13.543809",
+  "last_expansion": "2026-12-02T01:20:04.270380",
   "total_pipelines": 10,
   "groq_suggested_streams": [
     {
       "suggestion": "Gumroad",
       "date": "2026-11-17T15:34:13.543757"
+    },
+    {
+      "suggestion": "Skool community",
+      "date": "2026-12-02T01:20:04.270327"
     }
   ]
 }

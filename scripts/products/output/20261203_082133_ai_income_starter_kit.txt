@@ -1,0 +1,162 @@
+AI Income Starter Kit
+============================================================
+Unlock 50 expert ChatGPT prompts designed to help you launch and grow profitable AI side hustles. Start generating revenue streams quickly with proven strategies and ready-to-use templates.
+
+© 2026 AI Income Daily
+
+============================================================
+
+1. Niche Validation
+Prompt: Act as an expert market researcher. Analyze the profitability and competition of [Insert Niche] and give me a 5-step validation plan to ensure it can generate income.
+
+2. Digital Product Ideation
+Prompt: Generate 10 digital product ideas for [Target Audience] that can be created in under a weekend and sold for between $20 and $50.
+
+3. High-Converting Landing Page Copy
+Prompt: Write the headline, subheadline, and bullet points for a landing page selling [Product/Service], using the PAS (Problem-Agitate-Solve) copywriting framework.
+
+4. Cold Email Outreach Template
+Prompt: Write a short, personalized cold email to [Target Client Type] offering my [Freelance Service], focusing entirely on the ROI they will receive rather than my skills.
+
+5. Upwork Profile Optimization
+Prompt: Rewrite my Upwork profile overview for a [Your Skillset] specialist. Make it hook the client in the first two sentences and end with a clear, low-friction call to action.
+
+6. YouTube Script Outline
+Prompt: Create a 10-minute YouTube video script outline for the topic [Insert Topic] designed to maximize viewer retention and naturally promote my [Product/Service] at the end.
+
+7. Automated Email Welcome Sequence
+Prompt: Write a 3-part automated email welcome sequence for new subscribers of [Your Newsletter/Brand], designed to build trust and pitch a low-ticket tripwire offer in email 3.
+
+8. SEO Blog Post Outline
+Prompt: Create an SEO-optimized blog post outline targeting the keyword "[Insert Keyword]" that includes H2s, H3s, and suggestions for internal links and visual assets.
+
+9. Twitter/X Thread for Lead Generation
+Prompt: Write a 7-part Twitter/X thread about [Topic] that establishes authority and ends with a call to action asking users to comment a specific keyword to receive a free resource via DM.
+
+10. Facebook Ad Copy
+Prompt: Write three variations of Facebook ad copy targeting [Audience] to promote [Product/Service], focusing on curiosity, social proof, and urgency.
+
+11. Newsletter Sponsorship Pitch
+Prompt: Write a professional pitch email to potential sponsors for my newsletter [Newsletter Name], highlighting our audience demographics, open rates, and available sponsorship packages.
+
+12. Freelance Rate Increase Script
+Prompt: Write an email to an existing freelance client announcing a rate increase for my [Service], justifying the price hike with the results I've delivered over the past [Timeframe].
+
+13. Client Onboarding Questionnaire
+Prompt: Create a 5-question onboarding questionnaire for new [Service] clients that helps me gather all necessary assets and align expectations before day one.
+
+14. IG Reels Hook Generator
+Prompt: Give me 10 scroll-stopping hooks for Instagram Reels related to [Your Niche] that grab attention in the first 3 seconds.
+
+15. Productized Service Packaging
+Prompt: Help me package my [Skill/Service] into a fixed-price, tiered productized service (Basic, Pro, Elite) with clear deliverables and turnaround times.
+
+16. E-commerce Product Descriptions
+Prompt: Write a persuasive e-commerce product description for [Product] that highlights sensory details, emotional benefits, and overcomes common buyer objections.
+
+17. Affiliate Marketing Review Post
+Prompt: Outline a high-converting affiliate product review blog post for [Product Name] that includes an honest pros/cons list, comparison table, and strong call-to-action buttons.
+
+18. LinkedIn Lead Generation Post
+Prompt: Write a professional LinkedIn post sharing a case study or lesson learned from working with a client in [Industry], ending with an invitation to message me for similar results.
+
+19. Sales Call Objection Handler
+Prompt: Give me exact word-for-word scripts to handle the top 3 pricing and timing objections when selling [Product/Service] on a sales call.
+
+20. Time-Blocking Weekly Schedule
+Prompt: Create a 40-hour weekly time-blocked schedule for a solopreneur balancing client work, content creation, product development, and admin tasks.
+
+21. Standard Operating Procedure (SOP)
+Prompt: Write a step-by-step Standard Operating Procedure (SOP) for [Insert Task, e.g., editing a YouTube video] so I can easily delegate it to a virtual assistant.
+
+22. AI Prompt Engineering for Repetitive Tasks
+Prompt: Act as an automation expert. Write a master prompt I can use daily to summarize 10 industry news articles into 3 bullet points for my curation newsletter.
+
+23. Client Retention Email
+Prompt: Write a quarterly check-in email to past freelance clients offering a seasonal audit of their [Area you help with] to win back repeat business.
+
+24. Webinar Presentation Structure
+Prompt: Outline a 45-minute sales webinar structure for selling a high-ticket program about [Topic], following the classic problem-solution-offer framework.
+
+25. Podcast Guest Pitch Email
+Prompt: Write a compelling pitch email to a top-tier podcast host in the [Niche] space, proposing 3 unique, high-value episode topics I can speak on.
+
+26. Repurposing Content Strategy
+Prompt: Take this long-form article [Paste Article] and break it down into 1 LinkedIn post, 3 Twitter tweets, and 1 Instagram Carousel text outline.
+
+27. Grant or Funding Proposal Intro
+Prompt: Write a compelling executive summary for a proposal seeking funding for [Project/Business Idea], emphasizing community impact and scalability.
+
+28. Portfolio Case Study Writer
+Prompt: Using the following raw notes [Insert Notes], write a compelling case study detailing how I helped [Client Type] achieve [Result] using [My Service].
+
+29. Low-Ticket Impulse Buy Offer
+Prompt: Brainstorm 3 micro-offer ideas priced under $15 (like templates, checklists, or mini-guides) that I can sell instantly to warm traffic on my website.
+
+30. Email Subject Line Generator
+Prompt: Generate 10 high-open-rate email subject lines for a broadcast promoting [Insert Offer/Topic], using curiosity, urgency, and benefit-driven angles.
+
+31. Competitor Gap Analysis
+Prompt: Analyze the top strengths and weaknesses of my top competitor [Competitor Name] in the [Niche] space, and identify 3 gaps I can exploit to win their customers.
+
+32. Subscription Box Curation
+Prompt: Generate a 6-month product curation and sourcing plan for a subscription box targeting [Niche Audience] with a budget of [$X] per box.
+
+33. Client Offboarding & Review Request
+Prompt: Write a warm offboarding email for a completed client project that delivers final assets and asks for a video or written testimonial with a structured 3-part review prompt.
+
+34. Partnership/JV Proposal
+Prompt: Write a joint-venture partnership proposal email to an influencer in my niche, outlining a win-win affiliate commission structure for promoting my [Product].
+
+35. Community Engagement Strategy
+Prompt: Outline a 30-day engagement strategy to build hype and activity inside a new free Facebook or Discord community for [Niche/Topic].
+
+36. FAQ Page Copywriter
+Prompt: Write the top 5 Frequently Asked Questions (and conversion-optimized answers) for a checkout page selling [Product/Service] to eliminate last-minute buyer hesitation.
+
+37. Press Release Writing
+Prompt: Write a professional press release announcing the launch of [New Product/Business], written in a newsworthy format tailored for tech and business journalists.
+
+38. AI Workflow Automation Audit
+Prompt: Review my daily business tasks [List Tasks] and identify which ones can be fully automated using tools like Zapier, ChatGPT, and Notion.
+
+39. Newsletter Monetization Brainstorm
+Prompt: Give me 5 creative ways to monetize a weekly newsletter with [Number] subscribers in the [Niche] industry beyond traditional ad sponsorships.
+
+40. Micro-Influencer Outreach Script
+Prompt: Write a DM script to reach out to micro-influencers on TikTok/Instagram, proposing a gifting-in-exchange-for-content campaign for my brand [Brand Name].
+
+41. Masterclass Curriculum Design
+Prompt: Design a 4-week masterclass curriculum on [Topic] that promises a specific transformation for students by the end of week four.
+
+42. Refund Recovery Email
+Prompt: Write an empathetic and persuasive email to customers who requested a refund for [Product], offering an alternative solution or a personalized fix to save the sale.
+
+43. Lead Magnet Creation Guide
+Prompt: Outline the step-by-step contents of a high-value PDF lead magnet titled "[Title]" that solves one specific pain point for [Target Audience].
+
+44. Dynamic Pricing Strategy
+Prompt: Recommend a tiered pricing strategy for my seasonal service [Service Name] to maximize revenue during peak demand and maintain cash flow during the off-season.
+
+45. Crisis Management/Client Apology
+Prompt: Write a professional response email to an unhappy client whose project was delayed, offering a sincere apology, a realistic new deadline, and a goodwill discount.
+
+46. Audit Checklist Creation
+Prompt: Create a comprehensive 10-point audit checklist that I can sell as a PDF or use as a high-ticket service deliverable for [Client Problem].
+
+47. Sales Page FAQ Creator
+Prompt: Generate 5 objection-crushing FAQs for a high-ticket coaching program sales page, addressing time, money, skepticism, and self-doubt.
+
+48. Local SEO Optimization Plan
+Prompt: Give me a localized SEO action plan to rank my brick-and-mortar business [Business Type] in the top 3 spots of Google Maps for [City/Location].
+
+49. B2B LinkedIn Connection Note
+Prompt: Write a 300-character LinkedIn connection request note for a decision-maker at [Target Company] that offers immediate value without pitching directly.
+
+50. Annual Business Review Template
+Prompt: Create an annual business review framework with 10 strategic questions to evaluate last year's revenue, operations, and marketing to plan the next year's growth.
+
+============================================================
+BONUS: Join AI Income Daily for daily strategies
+
+============================================================

@@ -1,8 +1,8 @@
 status: upload_failed
 assemble_outcome: success
 upload_outcome: failure
-run: 536
-timestamp: 2026-12-06T17:39:36Z
+run: 537
+timestamp: 2026-12-07T02:23:17Z
 --- assemble log ---
 
 [0/3] Researching trending topics...
@@ -10,18 +10,18 @@ timestamp: 2026-12-06T17:39:36Z
   ✓ YouTube: 0 trending titles
   ✓ Reddit: 0 hot posts
   ✓ Google Trends: 5 keywords scored
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 67자 · 0.7s
-  ✅ Topic selected: How to Make $5,000/Month With a Faceless AI YouTube Channel in 2026
-  📊 Trend-selected topic: 'How to Make $5,000/Month With a Faceless AI YouTube Channel '
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 58자 · 0.5s
+  ✅ Topic selected: How I Made $5,000 In 30 Days With This Faceless AI Channel
+  📊 Trend-selected topic: 'How I Made $5,000 In 30 Days With This Faceless AI Channel'
 
-🎬 Producing video: 'How to Make $5,000/Month With a Faceless AI YouTube Channel in 2026'
+🎬 Producing video: 'How I Made $5,000 In 30 Days With This Faceless AI Channel'
 
 [1/3] Generating script...
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 2467자 · 2.3s
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 6636자 · 5.9s
-  ✓ Title:     5 AI Tools To Make $5,000/Month Faceless YouTube Channel (2026)
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 2210자 · 1.9s
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 7580자 · 6.4s
+  ✓ Title:     5 AI Tools To Make $5000 Fast Faceless (2026)
   ✓ Tags:      20 tags
-  ✓ Thumbnail: $5000/MO FACELESS AI
+  ✓ Thumbnail: $5,000 FACELESS AI
 
 [2/3] Synthesizing voice...
   ✓ gTTS voice: audio.mp3
@@ -30,9 +30,9 @@ timestamp: 2026-12-06T17:39:36Z
   ✓ Thumbnail: thumbnail.jpg
   ✓ Video assembled: final.mp4
 
-✅ Video ready: 20261206_173833
-   Title:  5 AI Tools To Make $5,000/Month Faceless YouTube Channel (2026)
-   Size:   5.7 MB
+✅ Video ready: 20261207_022215
+   Title:  5 AI Tools To Make $5000 Fast Faceless (2026)
+   Size:   5.5 MB
 --- upload log ---
   ⚠ Token refresh failed: {
   "error": "invalid_grant",
@@ -66,8 +66,8 @@ RuntimeError: Failed to initiate upload: 401 {
         "reason": "CREDENTIALS_MISSING",
         "domain": "googleapis.com",
         "metadata": {
-          "method": "youtube.api.v3.V3DataVideoService.Insert",
-          "service": "youtube.googleapis.com"
+          "service": "youtube.googleapis.com",
+          "method": "youtube.api.v3.V3DataVideoService.Insert"
         }
       }
     ]

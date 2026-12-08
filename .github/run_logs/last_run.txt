@@ -1,29 +1,28 @@
 status: upload_failed
 assemble_outcome: success
 upload_outcome: failure
-run: 539
-timestamp: 2026-12-08T07:02:27Z
+run: 540
+timestamp: 2026-12-08T21:09:04Z
 --- assemble log ---
 
 [0/3] Researching trending topics...
 🔍 Researching trending topics...
   ✓ YouTube: 0 trending titles
   ✓ Reddit: 0 hot posts
-  ⚠ pytrends: HTTPSConnectionPool(host='trends.google.com', port=443): Max retries exceeded with url: /trends/api/widgetdata/multiline?req=%7B%22time%22%3A+%222026-12-01T07%5C%5C%3A01%5C%5C%3A10+2026-12-08T07%5C%5C%3A01%5C%5C%3A10%22%2C+%22resolution%22%3A+%22HOUR%22%2C+%22locale%22%3A+%22en-US%22%2C+%22comparisonItem%22%3A+%5B%7B%22geo%22%3A+%7B%7D%2C+%22complexKeywordsRestriction%22%3A+%7B%22keyword%22%3A+%5B%7B%22type%22%3A+%22BROAD%22%2C+%22value%22%3A+%22AI+tools+make+money+2026%22%7D%5D%7D%7D%2C+%7B%22geo%22%3A+%7B%7D%2C+%22complexKeywordsRestriction%22%3A+%7B%22keyword%22%3A+%5B%7B%22type%22%3A+%22BROAD%22%2C+%22value%22%3A+%22passive+income+automation+2026%22%7D%5D%7D%7D%2C+%7B%22geo%22%3A+%7B%7D%2C+%22complexKeywordsRestriction%22%3A+%7B%22keyword%22%3A+%5B%7B%22type%22%3A+%22BROAD%22%2C+%22value%22%3A+%22ChatGPT+side+hustle%22%7D%5D%7D%7D%2C+%7B%22geo%22%3A+%7B%7D%2C+%22complexKeywordsRestriction%22%3A+%7B%22keyword%22%3A+%5B%7B%22type%22%3A+%22BROAD%22%2C+%22value%22%3A+%22faceless+YouTube+income%22%7D%5D%7D%7D%2C+%7B%22geo%22%3A+%7B%7D%2C+%22complexKeywordsRestriction%22%3A+%7B%22keyword%22%3A+%5B%7B%22type%22%3A+%22BROAD%22%2C+%22value%22%3A+%22AI+side+hustle+beginner%22%7D%5D%7D%7D%5D%2C+%22requestOptions%22%3A+%7B%22property%22%3A+%22%22%2C+%22backend%22%3A+%22CM%22%2C+%22category%22%3A+0%7D%2C+%22userConfig%22%3A+%7B%22userType%22%3A+%22USER_TYPE_SCRAPER%22%7D%7D&token=AL0vPtgAAAAAaxj8tre7mq9R8EOEbw_lgBBshCR8lHQm&tz=360 (Caused by ResponseError('too many 429 error responses'))
-  ✓ Google Trends: 0 keywords scored
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 51자 · 9.2s
-  ✅ Topic selected: How I Made $4,832 in 7 Days With Faceless AI Videos
-  📊 Trend-selected topic: 'How I Made $4,832 in 7 Days With Faceless AI Videos'
+  ✓ Google Trends: 5 keywords scored
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 63자 · 0.6s
+  ✅ Topic selected: How I Made $5,420 With A Faceless AI YouTube Channel In 30 Days
+  📊 Trend-selected topic: 'How I Made $5,420 With A Faceless AI YouTube Channel In 30 D'
 
-🎬 Producing video: 'How I Made $4,832 in 7 Days With Faceless AI Videos'
+🎬 Producing video: 'How I Made $5,420 With A Faceless AI YouTube Channel In 30 Days'
 
 [1/3] Generating script...
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 2155자 · 5.6s
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 1987자 · 7.9s
   ⚠ gemini/gemini-3.5-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } → 2초 후 재시도 (1/3)
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 6844자 · 15.9s
-  ✓ Title:     7 AI Steps To Make $4,832 in 7 Days With Faceless Videos (2026)
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 6303자 · 5.7s
+  ✓ Title:     5 AI Tools To Make $5,420 Faceless Income Fast (2026)
   ✓ Tags:      20 tags
-  ✓ Thumbnail: $4,832 IN 7 DAYS
+  ✓ Thumbnail: $5,420 FACLESS AI
 
 [2/3] Synthesizing voice...
   ✓ gTTS voice: audio.mp3
@@ -32,8 +31,8 @@ timestamp: 2026-12-08T07:02:27Z
   ✓ Thumbnail: thumbnail.jpg
   ✓ Video assembled: final.mp4
 
-✅ Video ready: 20261208_070123
-   Title:  7 AI Steps To Make $4,832 in 7 Days With Faceless Videos (2026)
+✅ Video ready: 20261208_210812
+   Title:  5 AI Tools To Make $5,420 Faceless Income Fast (2026)
    Size:   5.6 MB
 --- upload log ---
   ⚠ Token refresh failed: {
@@ -68,8 +67,8 @@ RuntimeError: Failed to initiate upload: 401 {
         "reason": "CREDENTIALS_MISSING",
         "domain": "googleapis.com",
         "metadata": {
-          "method": "youtube.api.v3.V3DataVideoService.Insert",
-          "service": "youtube.googleapis.com"
+          "service": "youtube.googleapis.com",
+          "method": "youtube.api.v3.V3DataVideoService.Insert"
         }
       }
     ]

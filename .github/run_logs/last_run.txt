@@ -1,8 +1,8 @@
 status: upload_failed
 assemble_outcome: success
 upload_outcome: failure
-run: 540
-timestamp: 2026-12-08T21:09:04Z
+run: 541
+timestamp: 2026-12-09T05:24:57Z
 --- assemble log ---
 
 [0/3] Researching trending topics...
@@ -10,19 +10,18 @@ timestamp: 2026-12-08T21:09:04Z
   ✓ YouTube: 0 trending titles
   ✓ Reddit: 0 hot posts
   ✓ Google Trends: 5 keywords scored
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 63자 · 0.6s
-  ✅ Topic selected: How I Made $5,420 With A Faceless AI YouTube Channel In 30 Days
-  📊 Trend-selected topic: 'How I Made $5,420 With A Faceless AI YouTube Channel In 30 D'
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 67자 · 1.1s
+  ✅ Topic selected: How To Make $5,000/Month With A Faceless AI YouTube Channel In 2026
+  📊 Trend-selected topic: 'How To Make $5,000/Month With A Faceless AI YouTube Channel '
 
-🎬 Producing video: 'How I Made $5,420 With A Faceless AI YouTube Channel In 30 Days'
+🎬 Producing video: 'How To Make $5,000/Month With A Faceless AI YouTube Channel In 2026'
 
 [1/3] Generating script...
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 1987자 · 7.9s
-  ⚠ gemini/gemini-3.5-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } → 2초 후 재시도 (1/3)
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 6303자 · 5.7s
-  ✓ Title:     5 AI Tools To Make $5,420 Faceless Income Fast (2026)
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 2389자 · 2.2s
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 8251자 · 6.8s
+  ✓ Title:     7 AI Tools To Make $5,000/Month Faceless YouTube Channel (2026)
   ✓ Tags:      20 tags
-  ✓ Thumbnail: $5,420 FACLESS AI
+  ✓ Thumbnail: $5,000 FACELESS AI
 
 [2/3] Synthesizing voice...
   ✓ gTTS voice: audio.mp3
@@ -31,8 +30,8 @@ timestamp: 2026-12-08T21:09:04Z
   ✓ Thumbnail: thumbnail.jpg
   ✓ Video assembled: final.mp4
 
-✅ Video ready: 20261208_210812
-   Title:  5 AI Tools To Make $5,420 Faceless Income Fast (2026)
+✅ Video ready: 20261209_052354
+   Title:  7 AI Tools To Make $5,000/Month Faceless YouTube Channel (2026)
    Size:   5.6 MB
 --- upload log ---
   ⚠ Token refresh failed: {

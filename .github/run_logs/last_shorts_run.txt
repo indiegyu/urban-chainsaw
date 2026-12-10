@@ -1,13 +1,13 @@
 type: shorts
 status: upload_failed
-run: 257
-timestamp: 2026-12-09T01:04:53Z
+run: 258
+timestamp: 2026-12-10T05:22:31Z
 --- shorts log ---
 
 🎬 [Shorts] Generating script...
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 352자 · 0.9s
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 583자 · 1.0s
-  ✓ Title: This AI side hustle prints $1,000/week 🤯 #Shorts
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 357자 · 0.7s
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 582자 · 0.8s
+  ✓ Title: This AI side hustle prints $1,000/day 🤯 #Shorts
 
 🎙️  [Shorts] Synthesizing voice...
   ✓ gTTS voice
@@ -16,7 +16,7 @@ timestamp: 2026-12-09T01:04:53Z
   ✓ Shorts thumbnail: thumbnail.jpg
   ✓ Shorts video: final.mp4
 
-✅ Shorts ready: 20261209_010441 (0.8 MB)
+✅ Shorts ready: 20261210_052219 (0.8 MB)
 --- upload log ---
   ⚠ Token refresh failed: {
   "error": "invalid_grant",
@@ -50,8 +50,8 @@ RuntimeError: Failed to initiate upload: 401 {
         "reason": "CREDENTIALS_MISSING",
         "domain": "googleapis.com",
         "metadata": {
-          "service": "youtube.googleapis.com",
-          "method": "youtube.api.v3.V3DataVideoService.Insert"
+          "method": "youtube.api.v3.V3DataVideoService.Insert",
+          "service": "youtube.googleapis.com"
         }
       }
     ]

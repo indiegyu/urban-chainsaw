@@ -1,47 +1,77 @@
-status: assemble_failed
-assemble_outcome: failure
-upload_outcome: skipped
-run: 543
-timestamp: 2026-12-10T09:18:00Z
+status: upload_failed
+assemble_outcome: success
+upload_outcome: failure
+run: 544
+timestamp: 2026-12-11T02:19:16Z
 --- assemble log ---
 
 [0/3] Researching trending topics...
 🔍 Researching trending topics...
   ✓ YouTube: 0 trending titles
   ✓ Reddit: 0 hot posts
-  ✓ Google Trends: 5 keywords scored
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 63자 · 1.3s
-  ✅ Topic selected: How I Made $5,482 With A Faceless AI YouTube Channel In 30 Days
-  📊 Trend-selected topic: 'How I Made $5,482 With A Faceless AI YouTube Channel In 30 D'
+  ⚠ pytrends: HTTPSConnectionPool(host='trends.google.com', port=443): Max retries exceeded with url: /trends/api/widgetdata/multiline?req=%7B%22time%22%3A+%222026-12-04T02%5C%5C%3A18%5C%5C%3A24+2026-12-11T02%5C%5C%3A18%5C%5C%3A24%22%2C+%22resolution%22%3A+%22HOUR%22%2C+%22locale%22%3A+%22en-US%22%2C+%22comparisonItem%22%3A+%5B%7B%22geo%22%3A+%7B%7D%2C+%22complexKeywordsRestriction%22%3A+%7B%22keyword%22%3A+%5B%7B%22type%22%3A+%22BROAD%22%2C+%22value%22%3A+%22AI+tools+make+money+2026%22%7D%5D%7D%7D%2C+%7B%22geo%22%3A+%7B%7D%2C+%22complexKeywordsRestriction%22%3A+%7B%22keyword%22%3A+%5B%7B%22type%22%3A+%22BROAD%22%2C+%22value%22%3A+%22passive+income+automation+2026%22%7D%5D%7D%7D%2C+%7B%22geo%22%3A+%7B%7D%2C+%22complexKeywordsRestriction%22%3A+%7B%22keyword%22%3A+%5B%7B%22type%22%3A+%22BROAD%22%2C+%22value%22%3A+%22ChatGPT+side+hustle%22%7D%5D%7D%7D%2C+%7B%22geo%22%3A+%7B%7D%2C+%22complexKeywordsRestriction%22%3A+%7B%22keyword%22%3A+%5B%7B%22type%22%3A+%22BROAD%22%2C+%22value%22%3A+%22faceless+YouTube+income%22%7D%5D%7D%7D%2C+%7B%22geo%22%3A+%7B%7D%2C+%22complexKeywordsRestriction%22%3A+%7B%22keyword%22%3A+%5B%7B%22type%22%3A+%22BROAD%22%2C+%22value%22%3A+%22AI+side+hustle+beginner%22%7D%5D%7D%7D%5D%2C+%22requestOptions%22%3A+%7B%22property%22%3A+%22%22%2C+%22backend%22%3A+%22CM%22%2C+%22category%22%3A+0%7D%2C+%22userConfig%22%3A+%7B%22userType%22%3A+%22USER_TYPE_SCRAPER%22%7D%7D&token=AL0vPtgAAAAAaxyu8FBDHV4gFulz_d9-IFE2nhHdIYfN&tz=360 (Caused by ResponseError('too many 429 error responses'))
+  ✓ Google Trends: 0 keywords scored
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 69자 · 0.7s
+  ✅ Topic selected: How I Made $4,850/Month With This Faceless AI YouTube Channel in 2024
+  📊 Trend-selected topic: 'How I Made $4,850/Month With This Faceless AI YouTube Channe'
 
-🎬 Producing video: 'How I Made $5,482 With A Faceless AI YouTube Channel In 30 Days'
+🎬 Producing video: 'How I Made $4,850/Month With This Faceless AI YouTube Channel in 2024'
 
 [1/3] Generating script...
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 2001자 · 1.8s
-  ⚠ gemini/gemini-3.5-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } → 2초 후 재시도 (1/3)
-  ⚠ gemini/gemini-3.5-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } → 4초 후 재시도 (2/3)
-  ⚠ gemini/gemini-3.5-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } → 8초 후 재시도 (3/3)
-  ⚠ gemini/gemini-3.5-flash-lite 재시도 소진 — 다음 provider로 폴백
-  ⚠ gemini/gemini-3.1-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } → 2초 후 재시도 (1/3)
-  ⚠ gemini/gemini-3.1-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } → 4초 후 재시도 (2/3)
-  ⚠ gemini/gemini-3.1-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } → 8초 후 재시도 (3/3)
-  ⚠ gemini/gemini-3.1-flash-lite 재시도 소진 — 다음 provider로 폴백
-  ⚠ gemini/gemini-3.8-flash 사용 불가: 400 잘못된 요청: { "error": { "code": 400, "message": "Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.", "status": "INVALID_ARGUMENT" } }
-  ⚠ groq/openai/gpt-oss-120b 사용 불가: 401 인증/권한 오류: {"error":{"message":"Invalid API Key","type":"invalid_request_error","code":"invalid_api_key"}}
-Traceback (most recent call last):
-  File "/home/runner/work/urban-chainsaw/urban-chainsaw/scripts/video/assemble_video.py", line 256, in <module>
-    run(topic)
-  File "/home/runner/work/urban-chainsaw/urban-chainsaw/scripts/video/assemble_video.py", line 227, in run
-    meta = generate_script(topic, seo_context=seo_context)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/urban-chainsaw/urban-chainsaw/scripts/video/assemble_video.py", line 76, in generate_script
-    script = _llm([
-             ^^^^^^
-  File "/home/runner/work/urban-chainsaw/urban-chainsaw/scripts/video/assemble_video.py", line 43, in _llm
-    return llm_complete(
-           ^^^^^^^^^^^^^
-  File "/home/runner/work/urban-chainsaw/urban-chainsaw/scripts/llm.py", line 472, in complete
-    raise LLMError(f"LLM 호출 실패 — {detail}")
-llm.LLMError: LLM 호출 실패 — gemini/gemini-3.5-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } | gemini/gemini-3.5-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } | gemini/gemini-3.5-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } | gemini/gemini-3.5-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } | gemini/gemini-3.1-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } | gemini/gemini-3.1-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 2634자 · 2.4s
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 6275자 · 4.9s
+  ✓ Title:     7 AI Faceless YouTube Tools To Make $4,850/Month Fast (2026)
+  ✓ Tags:      20 tags
+  ✓ Thumbnail: $4,850 FACLESS AI
+
+[2/3] Synthesizing voice...
+  ✓ gTTS voice: audio.mp3
+
+[3/3] Generating thumbnail & assembling video...
+  ✓ Thumbnail: thumbnail.jpg
+  ✓ Video assembled: final.mp4
+
+✅ Video ready: 20261211_021828
+   Title:  7 AI Faceless YouTube Tools To Make $4,850/Month Fast (2026)
+   Size:   5.4 MB
 --- upload log ---
-(no log)
+  ⚠ Token refresh failed: {
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+Traceback (most recent call last):
+  File "/home/runner/work/urban-chainsaw/urban-chainsaw/scripts/video/upload_youtube.py", line 256, in <module>
+    run(sys.argv[1])
+  File "/home/runner/work/urban-chainsaw/urban-chainsaw/scripts/video/upload_youtube.py", line 236, in run
+    video_id = upload_video(
+               ^^^^^^^^^^^^^
+  File "/home/runner/work/urban-chainsaw/urban-chainsaw/scripts/video/upload_youtube.py", line 144, in upload_video
+    raise RuntimeError(f"Failed to initiate upload: {init_resp.status_code} {init_resp.text}")
+RuntimeError: Failed to initiate upload: 401 {
+  "error": {
+    "code": 401,
+    "message": "Request is missing required authentication credential. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
+    "errors": [
+      {
+        "message": "Login Required.",
+        "domain": "global",
+        "reason": "required",
+        "location": "Authorization",
+        "locationType": "header"
+      }
+    ],
+    "status": "UNAUTHENTICATED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "CREDENTIALS_MISSING",
+        "domain": "googleapis.com",
+        "metadata": {
+          "method": "youtube.api.v3.V3DataVideoService.Insert",
+          "service": "youtube.googleapis.com"
+        }
+      }
+    ]
+  }
+}
+

@@ -1,0 +1,408 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-15",
+  "currency": "KRW",
+  "market": "KR",
+  "site": {
+    "name": "IT·작업 장비 비교 허브",
+    "publisher": "AI Income Daily (indiegyu)",
+    "url": "https://indiegyu.github.io/urban-chainsaw/gear/",
+    "home_url": "https://indiegyu.github.io/urban-chainsaw/",
+    "description": "재택·개발·사무용 IT 장비 10종을 실제 판매가와 핵심 스펙, 장단점, 추천 대상으로 비교한 한국어 허브. 모든 가격은 2026-12-15에 국내 판매처·제조사 공식 정보로 확인했다."
+  },
+  "affiliate": {
+    "enabled": false,
+    "network": "coupang_partners",
+    "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+    "search_url_template": "https://www.coupang.com/np/search?q={query}",
+    "note": "쿠팡파트너스 링크가 발급되면 각 상품의 coupang_url에 붙여넣고 enabled를 true로 바꾸면 전체 구매 버튼과 대가성 문구가 한 번에 반영된다. HTML 재생성은 필요 없다."
+  },
+  "categories": [
+    {
+      "id": "monitor",
+      "name": "모니터",
+      "emoji": "🖥️"
+    },
+    {
+      "id": "keyboard",
+      "name": "키보드",
+      "emoji": "⌨️"
+    },
+    {
+      "id": "mouse",
+      "name": "마우스",
+      "emoji": "🖱️"
+    },
+    {
+      "id": "audio",
+      "name": "헤드폰·이어폰",
+      "emoji": "🎧"
+    },
+    {
+      "id": "desk",
+      "name": "거치대·허브",
+      "emoji": "🔌"
+    }
+  ],
+  "products": [
+    {
+      "id": "lg-27up850k",
+      "rank": 1,
+      "category": "monitor",
+      "brand": "LG전자",
+      "name": "LG 울트라HD 27UP850K",
+      "price_krw": 429000,
+      "price_low": 426900,
+      "price_high": 429000,
+      "price_range": "42만 6,900원 ~ 42만 9,000원",
+      "price_note": "LG전자 공식몰 429,000원(2026-12-15 확인), 신세계쇼핑 426,900원 등",
+      "spec_short": "27형 · 4K UHD · IPS · USB-C 90W",
+      "spec": "68.4cm(27형) IPS / 3840×2160 60Hz / 400nits / DCI-P3 95% / DisplayHDR 400 / USB-C(PD 90W) 1 · DP 1.4 1 · HDMI 2.0 2 · USB-A 3.0 2 / 5W 스피커 2개 / 높낮이 110mm·피벗·틸트 / 5.9kg(스탠드 포함) / 출시 2024-12",
+      "best_for": "노트북 한 대를 케이블 하나로 충전·화면·USB까지 붙여 쓰려는 재택 개발자·디자이너",
+      "pros": [
+        "USB-C PD 90W로 맥북·노트북을 충전하면서 화면·USB 확장까지 한 케이블로 해결",
+        "27형 4K라 코드·문서 텍스트가 촘촘하게 읽히고 DCI-P3 95%로 색 작업도 무난",
+        "높낮이 110mm와 피벗을 지원해 세로 코딩 화면으로 돌려 쓰기 좋음",
+        "스피커 내장이라 별도 스피커 없이 바로 사용 가능"
+      ],
+      "cons": [
+        "60Hz 고정이라 고주사율 게임용으로는 부적합",
+        "스위블(좌우 회전)은 지원하지 않아 각도 조절은 틸트·피벗에 한정",
+        "보증 1년, 4K 27형 중에서는 중간 가격대"
+      ],
+      "coupang_url": "",
+      "coupang_query": "LG 울트라HD 27UP850K 모니터",
+      "official_url": "https://www.lge.co.kr/monitors/27up850k",
+      "source": {
+        "name": "LG전자 공식 제품 페이지",
+        "url": "https://www.lge.co.kr/monitors/27up850k",
+        "checked": "2026-12-15"
+      }
+    },
+    {
+      "id": "samsung-g5-g50f",
+      "rank": 2,
+      "category": "monitor",
+      "brand": "삼성전자",
+      "name": "삼성 오디세이 G5 G50F (LS27FG500)",
+      "price_krw": 298990,
+      "price_low": 298990,
+      "price_high": 305000,
+      "price_range": "29만 8,990원 ~ 30만 5,000원",
+      "price_note": "다나와 최저가 298,990원(2026-12-15 확인, 103개 판매처)",
+      "spec_short": "27형 · QHD 180Hz · IPS · 높낮이",
+      "spec": "68.4cm(27형) IPS / 2560×1440 180Hz / 1ms(GTG) / 300nits / HDR10 / sRGB 99% / HDMI 2.0 1 · DP 1.2 1 · 헤드폰 아웃 / 높낮이 105mm·피벗·스위블·틸트 / 스피커 없음 / 4.1kg / 출시 2025-11",
+      "best_for": "30만 원 예산으로 27형 QHD 화면을 넓게 쓰면서 가끔 게임도 하는 사람",
+      "pros": [
+        "QHD 180Hz IPS를 30만 원 안팎에 살 수 있는 가성비 구간",
+        "높낮이·피벗·스위블까지 되는 풀 스탠드라 모니터암 없이도 자세 맞추기 쉬움",
+        "sRGB 99%로 웹·문서·영상 작업 색은 충분"
+      ],
+      "cons": [
+        "밝기 300nits라 HDR10은 이름만 있는 수준",
+        "스피커가 없어 별도 스피커나 헤드폰 필요",
+        "USB-C 입력이 없어 노트북은 HDMI/DP 변환 젠더가 필요"
+      ],
+      "coupang_url": "",
+      "coupang_query": "삼성 오디세이 G5 G50F LS27FG500",
+      "official_url": "https://prod.danawa.com/info/?cate=112757&pcode=99893291",
+      "source": {
+        "name": "다나와 가격비교 · 삼성전자 제공 스펙",
+        "url": "https://prod.danawa.com/info/?cate=112757&pcode=99893291",
+        "checked": "2026-12-15"
+      }
+    },
+    {
+      "id": "leopold-fc900r-pd",
+      "rank": 3,
+      "category": "keyboard",
+      "brand": "레오폴드",
+      "name": "레오폴드 FC900R PD",
+      "price_krw": 125000,
+      "price_low": 125000,
+      "price_high": 128000,
+      "price_range": "12만 5,000원 (+ 배송비 3,000원)",
+      "price_note": "레오폴드 공식몰 125,000원(2026-12-15 확인, 배송비 3,000원 별도)",
+      "spec_short": "풀배열 104키 · 체리축 · PBT 키캡",
+      "spec": "풀배열 104키 / 체리 MX 스위치(저소음 적축 45g 기준) / PBT 이중사출 키캡 · 한/영 정각 / 스텝스컬쳐2 · 스테빌라이저 / 동시입력 무한 / 탈착식 케이블 / 440×140×33mm · 1,200g / 유선 USB",
+      "best_for": "숫자패드를 매일 쓰고, 조용하면서 오래 쓰는 유선 키보드를 원하는 사무·회계·개발",
+      "pros": [
+        "체리 정품축에 PBT 이중사출 키캡이라 키가 번들거리지 않고 오래 감",
+        "저소음 적축 기준이라 사무실·야간 타건 소음이 작음",
+        "동시입력 무한, 한글 각인 기본, 국내 정식 A/S"
+      ],
+      "cons": [
+        "유선 전용이라 무선·RGB는 없음",
+        "풀배열 440mm로 책상 폭을 넓게 차지",
+        "구매 후 스위치를 바로 바꾸는 핫스왑은 지원하지 않음"
+      ],
+      "coupang_url": "",
+      "coupang_query": "레오폴드 FC900R PD 키보드",
+      "official_url": "https://www.leopold.co.kr/",
+      "source": {
+        "name": "레오폴드 공식몰 · 다나와 스펙",
+        "url": "https://prod.danawa.com/info/?pcode=10550661",
+        "checked": "2026-12-15"
+      }
+    },
+    {
+      "id": "keychron-k8-pro-max",
+      "rank": 4,
+      "category": "keyboard",
+      "brand": "Keychron",
+      "name": "Keychron K8 Pro MAX (텐키리스 무선 기계식)",
+      "price_krw": 149000,
+      "price_low": 144000,
+      "price_high": 149000,
+      "price_range": "14만 4,000원 ~ 14만 9,000원",
+      "price_note": "다나와 최저가 149,000원(2026-12-01 갱신), 저소음 화이트축 144,000원",
+      "spec_short": "87키 · 2.4GHz·BT·유선 · 핫스왑",
+      "spec": "80% 텐키리스 87키 / 키크론 K PRO·Super 스위치(저소음 적축 45g, 저소음 화이트축 38g 등) / 무선 2.4GHz + 블루투스 5.1 + USB-C 유선, 최대 5대 연결 / 폴링레이트 1,000Hz(블루투스 90Hz) / 4,000mAh(백라이트 OFF 약 146시간) / PBT 이중사출 OSA 키캡 · 핫스왑(3·5핀) / 맥·윈도우 겸용 / 359.2×129.2mm · 1,508g",
+      "best_for": "맥과 윈도우 PC를 번갈아 쓰고, 좁은 책상에서 무선으로 쓰고 싶은 개발자",
+      "pros": [
+        "2.4GHz·블루투스·유선으로 최대 5대를 오가며 사용",
+        "핫스왑과 설치 없는 웹 런처로 키맵·매크로를 바로 바꿈",
+        "저소음 축을 고를 수 있고 PBT 키캡·흡음재로 타건 소리가 정돈됨",
+        "정품 등록 시 보증 2년"
+      ],
+      "cons": [
+        "텐키리스라 숫자패드는 없음",
+        "1,508g으로 무거워 들고 다니는 용도에는 부적합",
+        "무선 백라이트를 켜면 배터리 사용 시간이 크게 줄어듦"
+      ],
+      "coupang_url": "",
+      "coupang_query": "키크론 K8 Pro MAX 키보드",
+      "official_url": "https://keychron.kr/products/k8pro_max",
+      "source": {
+        "name": "키크론 공식 · 다나와 가격",
+        "url": "https://prod.danawa.com/info/?pcode=71060543",
+        "checked": "2026-12-15"
+      }
+    },
+    {
+      "id": "logitech-mx-master-3s",
+      "rank": 5,
+      "category": "mouse",
+      "brand": "로지텍",
+      "name": "로지텍 MX Master 3S",
+      "price_krw": 130760,
+      "price_low": 130760,
+      "price_high": 149000,
+      "price_range": "13만 760원 ~ 14만 9,000원",
+      "price_note": "에누리 최저가 130,760원(2026-12-15 갱신), 로지텍코리아 정품 14만 원대",
+      "spec_short": "8,000 DPI · 무소음 · 3대 멀티",
+      "spec": "무선(블루투스 / Logi Bolt) / 다크필드 센서 8,000 DPI(유리 위 추적) / 무소음 클릭(클릭음 90% 감소) / MagSpeed 전자 스크롤(초당 1,000줄) / 7버튼 · 가로 스크롤 / 최대 3대 멀티페어링 / USB-C, 완충 시 최대 70일 / 124.9×84.3×51mm · 141g / 오른손 전용",
+      "best_for": "하루 8시간 이상 마우스를 쓰고, 여러 PC를 오가며 작업하는 사무·개발",
+      "pros": [
+        "유리처럼 까다로운 표면에서도 트래킹되는 다크필드 센서",
+        "무소음 클릭과 전자 스크롤 휠로 도서관·야간 작업에서도 조용함",
+        "3대 멀티페어링과 로지텍 플로우로 PC 간 파일·클립보드 이동",
+        "충전 한 번에 최대 70일"
+      ],
+      "cons": [
+        "141g으로 가벼운 사무용 마우스보다 무거움",
+        "오른손 전용(왼손 모델 없음)",
+        "가격이 일반 무선 마우스의 3~4배"
+      ],
+      "coupang_url": "",
+      "coupang_query": "로지텍 MX Master 3S 무선 마우스",
+      "official_url": "https://www.logitech.com/ko-kr/shop/p/mx-master-3s",
+      "source": {
+        "name": "로지텍 공식 · 에누리 가격",
+        "url": "https://price.enuri.com/catalog/90177903",
+        "checked": "2026-12-15"
+      }
+    },
+    {
+      "id": "logitech-lift",
+      "rank": 6,
+      "category": "mouse",
+      "brand": "로지텍",
+      "name": "로지텍 Lift 버티컬 마우스",
+      "price_krw": 73900,
+      "price_low": 73900,
+      "price_high": 92000,
+      "price_range": "7만 3,900원 ~ 9만 2,000원",
+      "price_note": "컴퓨존 73,900원(2026-12-15 확인), 11번가 88,320원",
+      "spec_short": "57° 버티컬 · 4,000 DPI · 무소음",
+      "spec": "버티컬 57° 인체공학 / 4,000 DPI / 6버튼+휠 / 무소음 클릭·저소음 휠 / 블루투스 LE · Logi Bolt / 최대 3대 멀티페어링 / AA 건전지 사용 / 70×108×71mm · 125g / 오른손·왼손 모델",
+      "best_for": "손목 통증이 시작됐거나 손이 작아 큰 버티컬 마우스가 부담스러운 사람",
+      "pros": [
+        "악수하듯 57° 기울어진 자세로 손목 비틀림을 줄임",
+        "손이 작은 편에 맞는 크기로 큰 버티컬 마우스보다 부담이 적음",
+        "왼손 모델이 있어 왼손잡이도 선택 가능",
+        "무소음 클릭·휠로 사무실에서 조용함"
+      ],
+      "cons": [
+        "버티컬 특성상 세밀한 포인터 작업(포토샵 등)에 적응 기간이 필요",
+        "4,000 DPI로 고해상도·고속 이동에는 MX Master보다 불리",
+        "구매 후기에 마우스를 들어 옮길 때 바닥이 미끄러진다는 지적이 있음"
+      ],
+      "coupang_url": "",
+      "coupang_query": "로지텍 리프트 버티컬 무선 마우스",
+      "official_url": "https://www.logitech.com/ko-kr/shop/p/lift-vertical-ergonomic-mouse",
+      "source": {
+        "name": "로지텍 공식 · 컴퓨존 가격",
+        "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=901865",
+        "checked": "2026-12-15"
+      }
+    },
+    {
+      "id": "sony-wh-1000xm6",
+      "rank": 7,
+      "category": "audio",
+      "brand": "소니",
+      "name": "소니 WH-1000XM6",
+      "price_krw": 467430,
+      "price_low": 467430,
+      "price_high": 499000,
+      "price_range": "46만 7,430원 ~ 49만 9,000원 (출시가 61만 9,000원)",
+      "price_note": "다나와 최저가 467,430원(2026-12-10 갱신, 148개 판매처)",
+      "spec_short": "오버이어 ANC · 30시간 · 254g",
+      "spec": "밀폐형 오버이어 / 30mm 다이내믹 드라이버 / QN3 노이즈캔슬링 프로세서 + V2 / 12개 마이크 적응형 ANC / 블루투스 5.3 · LE Audio / LDAC·LC3·AAC·SBC / 최대 30시간(ANC ON) · 40시간(ANC OFF), USB-C / 멀티포인트 2대 / 3.5mm 유선 연결 / 254g / 접이식 / 출시 2025-05",
+      "best_for": "오픈오피스·카페에서 집중해야 하고, 회의 통화 품질도 중요한 하이브리드 근무자",
+      "pros": [
+        "QN3 칩과 12개 마이크 기반 적응형 ANC로 소음 차단이 최상위권",
+        "LDAC 고음질 코덱과 유선 3.5mm 연결을 모두 지원",
+        "254g에 접이식이라 장시간 착용·이동 부담이 적음",
+        "ANC 켜고 30시간, 끄면 40시간 사용"
+      ],
+      "cons": [
+        "출시가 61만 9,000원으로 가격대가 높음",
+        "여름철 이어패드 열감과 두상 압박은 여전히 호불호",
+        "이어버드와 달리 부피가 있어 휴대가 간편하진 않음"
+      ],
+      "coupang_url": "",
+      "coupang_query": "소니 WH-1000XM6 노이즈캔슬링 헤드폰",
+      "official_url": "https://www.sony.co.kr/headphones/products/wh-1000xm6",
+      "source": {
+        "name": "소니코리아 공식 · 다나와 가격",
+        "url": "https://prod.danawa.com/info/?cate=10348972&pcode=92622830",
+        "checked": "2026-12-15"
+      }
+    },
+    {
+      "id": "galaxy-buds3-pro",
+      "rank": 8,
+      "category": "audio",
+      "brand": "삼성전자",
+      "name": "갤럭시 버즈3 프로",
+      "price_krw": 232600,
+      "price_low": 232600,
+      "price_high": 249000,
+      "price_range": "23만 2,600원 ~ 24만 9,000원 (출시가 31만 9,000원)",
+      "price_note": "다나와 최저가 232,600원(2026-12-15 확인, 99개 판매처)",
+      "spec_short": "커널형 2드라이버 · ANC · IP57",
+      "spec": "커널형 코드리스 / 10.5mm 다이내믹 + 6.1mm 평판형 2드라이버 / 블루투스 5.4 / 적응형 ANC·주변소리듣기 / SSC UHQ·AAC·SBC / 1회 6시간(ANC ON) · 케이스 포함 최대 26시간 / IP57 방수(이어버드) / 무선충전·USB-C / 이어버드 5.4g / 출시 2024-07",
+      "best_for": "갤럭시폰·갤럭시북과 함께 쓰면서 이동 중 통화·회의가 잦은 사람",
+      "pros": [
+        "우퍼+평판형 트위터 2드라이버로 음역 균형이 좋음",
+        "IP57 방수·방진으로 운동·비 오는 날에도 사용 가능",
+        "케이스 무선충전, 갤럭시 기기 자동 전환",
+        "노이즈캔슬링 강도를 단계별로 조절"
+      ],
+      "cons": [
+        "SSC·AI 통역 등 핵심 기능은 갤럭시 기기에서만 동작",
+        "케이스 포함 26시간은 경쟁 이어버드보다 짧은 편",
+        "커널형 이어팁 착용감은 사람에 따라 호불호"
+      ],
+      "coupang_url": "",
+      "coupang_query": "갤럭시 버즈3 프로 SM-R630N",
+      "official_url": "https://prod.danawa.com/info/?cate=12237349&pcode=59537216",
+      "source": {
+        "name": "다나와 가격비교 · 삼성전자 제공 스펙",
+        "url": "https://prod.danawa.com/info/?cate=12237349&pcode=59537216",
+        "checked": "2026-12-15"
+      }
+    },
+    {
+      "id": "samsung-st-n1000s",
+      "rank": 9,
+      "category": "desk",
+      "brand": "삼성전자",
+      "name": "삼성전자 ST-N1000S 접이식 노트북 거치대",
+      "price_krw": 44900,
+      "price_low": 44900,
+      "price_high": 44900,
+      "price_range": "4만 4,900원",
+      "price_note": "다나와·에누리 최저가 44,900원(2026-12-15 갱신)",
+      "spec_short": "알루미늄 2관절 · 17인치 · 5kg",
+      "spec": "접이식 2관절 알루미늄 / 높이·각도 조절 / 17인치대까지 / 최대 하중 5kg / 270×224mm · 0.9kg / 미끄럼방지 패드",
+      "best_for": "노트북 화면을 눈높이까지 올려 목·어깨 부담을 줄이려는 재택 사용자",
+      "pros": [
+        "높이와 각도를 함께 조절하는 2관절 구조",
+        "0.9kg 알루미늄에 하중 5kg으로 13~17인치 노트북 대부분 커버",
+        "4만 원대라 첫 거치대로 부담이 적고 삼성 정품 A/S"
+      ],
+      "cons": [
+        "노트북 화면과 키보드를 동시에 편한 높이로 맞출 수 없어 외장 키보드가 사실상 필요",
+        "접이식이라 높이를 올릴수록 타건 시 흔들림이 생길 수 있음",
+        "거치대 단독으로는 모니터를 대신하지 못함"
+      ],
+      "coupang_url": "",
+      "coupang_query": "삼성전자 ST-N1000S 노트북 거치대",
+      "official_url": "https://prod.danawa.com/info/?pcode=18681803",
+      "source": {
+        "name": "다나와 가격비교",
+        "url": "https://prod.danawa.com/info/?pcode=18681803",
+        "checked": "2026-12-15"
+      }
+    },
+    {
+      "id": "belkin-avc009fq",
+      "rank": 10,
+      "category": "desk",
+      "brand": "벨킨",
+      "name": "벨킨 AVC009fq 7포트 USB-C 멀티허브",
+      "price_krw": 59900,
+      "price_low": 59900,
+      "price_high": 70000,
+      "price_range": "5만 9,900원 ~ 7만 원대",
+      "price_note": "다나와 최저가 59,900원(2026-12-15 확인, 7개 판매처), 벨킨공식몰 6만 원대",
+      "spec_short": "HDMI 4K60 · SD · PD 100W",
+      "spec": "7포트 Type-C 멀티허브 / HDMI 2.0 4K@60Hz 1 / USB-A 3.x 5Gbps 2 / SD·microSD / 3.5mm 오디오 / USB-C PD 100W 패스스루 / 케이블 일체형 / 보증 2년 / 출시 2025-04",
+      "best_for": "포트가 적은 맥북에어·얇은 노트북에 모니터·SD카드·유선 오디오를 붙이려는 사람",
+      "pros": [
+        "HDMI 2.0으로 4K 60Hz 출력",
+        "SD와 microSD를 함께 지원해 카메라·드론 작업에 편함",
+        "PD 100W 패스스루로 노트북 충전을 허브에서 처리",
+        "벨킨 2년 보증"
+      ],
+      "cons": [
+        "USB 데이터가 5Gbps로 10Gbps 제품보다 느림",
+        "유선 이더넷이 없어 사무실 유선망은 별도 허브가 필요",
+        "USB-A 포트가 2개뿐이라 주변기기가 많으면 부족"
+      ],
+      "coupang_url": "",
+      "coupang_query": "벨킨 AVC009fq USB-C 멀티허브",
+      "official_url": "https://prod.danawa.com/vssearch/?productCodes=79000730",
+      "source": {
+        "name": "다나와 가격비교",
+        "url": "https://prod.danawa.com/vssearch/?productCodes=79000730",
+        "checked": "2026-12-15"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "재택·개발용 모니터는 27인치 QHD와 4K 중 무엇이 좋나요?",
+      "a": "노트북 충전과 화면을 케이블 하나로 해결하려면 USB-C PD를 지원하는 4K 제품(LG 27UP850K, 42만 원대)이 맞고, 가격을 30만 원 안팎으로 낮추고 게임까지 겸하려면 QHD 180Hz 제품(삼성 오디세이 G5 G50F, 29만 8,990원)이 맞습니다. 27인치 4K는 확대 설정을 100% 넘겨 쓰기 때문에 텍스트가 더 선명하고, QHD는 주사율과 가격에서 유리합니다."
+    },
+    {
+      "q": "기계식 키보드, 레오폴드 FC900R PD와 키크론 K8 Pro MAX 중 어떤 걸 골라야 하나요?",
+      "a": "숫자패드를 자주 쓰고 유선이어도 괜찮다면 레오폴드 FC900R PD(125,000원, 풀배열·체리축)가 낫고, 맥과 윈도우를 함께 쓰거나 책상이 좁고 무선이 필요하면 키크론 K8 Pro MAX(149,000원, 텐키리스·2.4GHz·핫스왑)가 맞습니다. 두 제품 모두 저소음 축을 고를 수 있어 사무실 소음 걱정은 적습니다."
+    },
+    {
+      "q": "노이즈캔슬링은 헤드폰과 이어버드 중 무엇을 사야 하나요?",
+      "a": "하루 종일 착용하며 차단 성능과 음질을 우선하면 헤드폰(소니 WH-1000XM6, 46만 원대·30시간)이, 이동 중 통화와 휴대성을 우선하면 이어버드(갤럭시 버즈3 프로, 23만 원대·IP57)가 맞습니다. 헤드폰은 부피와 여름철 열감이, 이어버드는 케이스 포함 26시간이라는 배터리 한계와 갤럭시 전용 기능 제약이 각각 단점입니다."
+    },
+    {
+      "q": "노트북 거치대만 사면 자세가 좋아지나요?",
+      "a": "거치대로 화면을 올리면 노트북 키보드도 같이 올라가 손목과 어깨가 불편해집니다. 고용노동부 「영상표시단말기(VDT) 취급근로자 작업관리지침」은 화면 상단을 눈높이에 두고 시거리 40cm 이상, 팔꿈치 내각 90도 이상을 권장하는데, 노트북 한 대로는 두 조건을 동시에 맞출 수 없습니다. 그래서 거치대(삼성 ST-N1000S, 44,900원)와 함께 외장 키보드·마우스를 예산에 넣어야 합니다."
+    },
+    {
+      "q": "이 페이지의 가격은 언제 기준인가요?",
+      "a": "모든 가격은 2026년 12월 15일에 제조사 공식몰·다나와·에누리에서 확인한 값입니다. 온라인 최저가는 쿠폰과 카드 할인에 따라 매일 바뀌므로, 구매 전 판매처에서 최종 결제가를 확인해야 합니다."
+    }
+  ]
+}

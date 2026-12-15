@@ -11,11 +11,12 @@
     "description": "재택·개발·사무용 IT 장비 10종을 실제 판매가와 핵심 스펙, 장단점, 추천 대상으로 비교한 한국어 허브. 모든 가격은 2026-12-15에 국내 판매처·제조사 공식 정보로 확인했다."
   },
   "affiliate": {
-    "enabled": false,
+    "enabled": true,
     "network": "coupang_partners",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "search_url_template": "https://www.coupang.com/np/search?q={query}",
-    "note": "쿠팡파트너스 링크가 발급되면 각 상품의 coupang_url에 붙여넣고 enabled를 true로 바꾸면 전체 구매 버튼과 대가성 문구가 한 번에 반영된다. HTML 재생성은 필요 없다."
+    "note": "쿠팡파트너스 링크가 발급되면 각 상품의 coupang_url에 붙여넣고 enabled를 true로 바꾸면 전체 구매 버튼과 대가성 문구가 한 번에 반영된다. HTML 재생성은 필요 없다.",
+    "partner_id": "AF9705984"
   },
   "categories": [
     {
@@ -70,7 +71,7 @@
         "스위블(좌우 회전)은 지원하지 않아 각도 조절은 틸트·피벗에 한정",
         "보증 1년, 4K 27형 중에서는 중간 가격대"
       ],
-      "coupang_url": "",
+      "coupang_url": "https://link.coupang.com/a/juMTt3zorI",
       "coupang_query": "LG 울트라HD 27UP850K 모니터",
       "official_url": "https://www.lge.co.kr/monitors/27up850k",
       "source": {
@@ -103,7 +104,7 @@
         "스피커가 없어 별도 스피커나 헤드폰 필요",
         "USB-C 입력이 없어 노트북은 HDMI/DP 변환 젠더가 필요"
       ],
-      "coupang_url": "",
+      "coupang_url": "https://link.coupang.com/a/juMXL93vTo",
       "coupang_query": "삼성 오디세이 G5 G50F LS27FG500",
       "official_url": "https://prod.danawa.com/info/?cate=112757&pcode=99893291",
       "source": {
@@ -136,7 +137,7 @@
         "풀배열 440mm로 책상 폭을 넓게 차지",
         "구매 후 스위치를 바로 바꾸는 핫스왑은 지원하지 않음"
       ],
-      "coupang_url": "",
+      "coupang_url": "https://link.coupang.com/a/juMZ6Lz8PA",
       "coupang_query": "레오폴드 FC900R PD 키보드",
       "official_url": "https://www.leopold.co.kr/",
       "source": {
@@ -170,7 +171,7 @@
         "1,508g으로 무거워 들고 다니는 용도에는 부적합",
         "무선 백라이트를 켜면 배터리 사용 시간이 크게 줄어듦"
       ],
-      "coupang_url": "",
+      "coupang_url": "https://link.coupang.com/a/juM1ZpG1QW",
       "coupang_query": "키크론 K8 Pro MAX 키보드",
       "official_url": "https://keychron.kr/products/k8pro_max",
       "source": {
@@ -204,7 +205,7 @@
         "오른손 전용(왼손 모델 없음)",
         "가격이 일반 무선 마우스의 3~4배"
       ],
-      "coupang_url": "",
+      "coupang_url": "https://link.coupang.com/a/juM3lKzvdA",
       "coupang_query": "로지텍 MX Master 3S 무선 마우스",
       "official_url": "https://www.logitech.com/ko-kr/shop/p/mx-master-3s",
       "source": {
@@ -238,7 +239,7 @@
         "4,000 DPI로 고해상도·고속 이동에는 MX Master보다 불리",
         "구매 후기에 마우스를 들어 옮길 때 바닥이 미끄러진다는 지적이 있음"
       ],
-      "coupang_url": "",
+      "coupang_url": "https://link.coupang.com/a/juM5dUjmwe",
       "coupang_query": "로지텍 리프트 버티컬 무선 마우스",
       "official_url": "https://www.logitech.com/ko-kr/shop/p/lift-vertical-ergonomic-mouse",
       "source": {
@@ -272,7 +273,7 @@
         "여름철 이어패드 열감과 두상 압박은 여전히 호불호",
         "이어버드와 달리 부피가 있어 휴대가 간편하진 않음"
       ],
-      "coupang_url": "",
+      "coupang_url": "https://link.coupang.com/a/juM6MbUmRg",
       "coupang_query": "소니 WH-1000XM6 노이즈캔슬링 헤드폰",
       "official_url": "https://www.sony.co.kr/headphones/products/wh-1000xm6",
       "source": {
@@ -306,7 +307,7 @@
         "케이스 포함 26시간은 경쟁 이어버드보다 짧은 편",
         "커널형 이어팁 착용감은 사람에 따라 호불호"
       ],
-      "coupang_url": "",
+      "coupang_url": "https://link.coupang.com/a/juNewbsQDs",
       "coupang_query": "갤럭시 버즈3 프로 SM-R630N",
       "official_url": "https://prod.danawa.com/info/?cate=12237349&pcode=59537216",
       "source": {
@@ -339,7 +340,7 @@
         "접이식이라 높이를 올릴수록 타건 시 흔들림이 생길 수 있음",
         "거치대 단독으로는 모니터를 대신하지 못함"
       ],
-      "coupang_url": "",
+      "coupang_url": "https://link.coupang.com/a/juNg9wtOfc",
       "coupang_query": "삼성전자 ST-N1000S 노트북 거치대",
       "official_url": "https://prod.danawa.com/info/?pcode=18681803",
       "source": {
@@ -373,7 +374,7 @@
         "유선 이더넷이 없어 사무실 유선망은 별도 허브가 필요",
         "USB-A 포트가 2개뿐이라 주변기기가 많으면 부족"
       ],
-      "coupang_url": "",
+      "coupang_url": "https://link.coupang.com/a/juNiANTpNk",
       "coupang_query": "벨킨 AVC009fq USB-C 멀티허브",
       "official_url": "https://prod.danawa.com/vssearch/?productCodes=79000730",
       "source": {

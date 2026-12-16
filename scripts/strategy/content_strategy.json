@@ -3,16 +3,16 @@
   "last_updated": "2026-12-15",
   "version": 39,
   "top_performing_formats": [
+    "Stop Doing ChatGPT Side Hustles Wrong: 3 Automated Workflows That Actually Print Money",
+    "How to Build a Fully Automated Faceless YouTube Channel Using Only Free AI Software in 2026",
+    "I Tested 10 'AI Passive Income' Tools for 30 Days (Here's the Exact Dollar Amount I Made)",
     "The 2026 AI Software Stack That Replaces a 5-Person Marketing Agency (And How to Monetize It)",
     "Build a $5,000/Month Automated Faceless YouTube Channel Using Only Free AI Tools (Step-by-Step Blueprint)",
     "I Tested 10 AI 'Make Money' Apps for 30 Days (Exact Revenue Reveal & Which Ones Are Scams)",
     "Stop Buying Bad Prompts: Build a High-Ticket AI Prompt Engineering Agency from Scratch",
     "The 2026 Faceless YouTube Blueprint: How to Automate $5k/Month Using Free AI Software",
     "I Tested 10 AI 'Make Money' Tools for 30 Days (Exact Revenue Reveal & ROI Breakdown)",
-    "The 2026 'Make Money Online' Blueprint: Building an Automated AI Micro-SaaS Without Writing Code",
-    "Stop Using ChatGPT Wrong: 3 Advanced Prompt Frameworks That Built Me a $5,000/Mo Faceless Business",
-    "I Tested 10 'AI Passive Income' Tools for 30 Days—Here’s the Exact Dollar Amount I Made",
-    "X AI Tools That Pay $Y/Month"
+    "The 2026 'Make Money Online' Blueprint: Building an Automated AI Micro-SaaS Without Writing Code"
   ],
   "top_performing_topics": [
     "AI tools for passive income",
@@ -172,7 +172,7 @@
       "required_secrets": []
     }
   },
-  "last_expansion": "2026-12-08T17:43:22.756459",
+  "last_expansion": "2026-12-16T01:56:35.018285",
   "total_pipelines": 10,
   "groq_suggested_streams": [
     {
@@ -186,6 +186,10 @@
     {
       "suggestion": "Medium Partner Program",
       "date": "2026-12-08T17:43:22.756407"
+    },
+    {
+      "suggestion": "Gumroad",
+      "date": "2026-12-16T01:56:35.018240"
     }
   ]
 }

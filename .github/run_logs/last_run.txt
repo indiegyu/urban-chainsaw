@@ -1,8 +1,8 @@
 status: upload_failed
 assemble_outcome: success
 upload_outcome: failure
-run: 562
-timestamp: 2026-12-19T14:52:56Z
+run: 563
+timestamp: 2026-12-19T23:48:24Z
 --- assemble log ---
 
 [0/3] Researching trending topics...
@@ -10,18 +10,18 @@ timestamp: 2026-12-19T14:52:56Z
   ✓ YouTube: 0 trending titles
   ✓ Reddit: 0 hot posts
   ✓ Google Trends: 5 keywords scored
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 60자 · 0.7s
-  ✅ Topic selected: How To Make $5,000 A Month With Faceless AI Channels In 2026
-  📊 Trend-selected topic: 'How To Make $5,000 A Month With Faceless AI Channels In 2026'
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 66자 · 0.6s
+  ✅ Topic selected: How to Make $5,000/Month With Faceless AI YouTube Channels in 2026
+  📊 Trend-selected topic: 'How to Make $5,000/Month With Faceless AI YouTube Channels i'
 
-🎬 Producing video: 'How To Make $5,000 A Month With Faceless AI Channels In 2026'
+🎬 Producing video: 'How to Make $5,000/Month With Faceless AI YouTube Channels in 2026'
 
 [1/3] Generating script...
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 2285자 · 2.0s
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 6643자 · 6.2s
-  ✓ Title:     7 AI Tools To Make $5,000 A Month With Faceless Channels (2026)
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 1986자 · 2.1s
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 7646자 · 6.4s
+  ✓ Title:     7 AI Tools To Make $5,000/Month With Faceless Channels (2026)
   ✓ Tags:      20 tags
-  ✓ Thumbnail: $5,000 FACELESS AI
+  ✓ Thumbnail: $5000/MO FACELESS AI
 
 [2/3] Synthesizing voice...
   ✓ gTTS voice: audio.mp3
@@ -30,9 +30,9 @@ timestamp: 2026-12-19T14:52:56Z
   ✓ Thumbnail: thumbnail.jpg
   ✓ Video assembled: final.mp4
 
-✅ Video ready: 20261219_145202
-   Title:  7 AI Tools To Make $5,000 A Month With Faceless Channels (2026)
-   Size:   5.5 MB
+✅ Video ready: 20261219_234738
+   Title:  7 AI Tools To Make $5,000/Month With Faceless Channels (2026)
+   Size:   5.6 MB
 --- upload log ---
   ⚠ Token refresh failed: {
   "error": "invalid_grant",

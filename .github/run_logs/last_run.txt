@@ -1,28 +1,27 @@
 status: upload_failed
 assemble_outcome: success
 upload_outcome: failure
-run: 568
-timestamp: 2026-12-22T16:29:43Z
+run: 569
+timestamp: 2026-12-23T01:10:32Z
 --- assemble log ---
 
 [0/3] Researching trending topics...
 🔍 Researching trending topics...
   ✓ YouTube: 0 trending titles
   ✓ Reddit: 0 hot posts
-  ✓ Google Trends: 5 keywords scored
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 60자 · 5.4s
-  ✅ Topic selected: How To Make $5,000 A Month With Faceless AI Channels In 2026
-  📊 Trend-selected topic: 'How To Make $5,000 A Month With Faceless AI Channels In 2026'
+  ✓ Google Trends: 0 keywords scored
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 59자 · 1.1s
+  ✅ Topic selected: How To Make $5,000/Month With AI YouTube Automation In 2024
+  📊 Trend-selected topic: 'How To Make $5,000/Month With AI YouTube Automation In 2024'
 
-🎬 Producing video: 'How To Make $5,000 A Month With Faceless AI Channels In 2026'
+🎬 Producing video: 'How To Make $5,000/Month With AI YouTube Automation In 2024'
 
 [1/3] Generating script...
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 2063자 · 2.3s
-  ⚠ gemini/gemini-3.5-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } → 2초 후 재시도 (1/3)
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 7516자 · 15.5s
-  ✓ Title:     7 AI Tools To Make $5,000/Month Faceless (2026)
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 2312자 · 3.8s
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 7477자 · 6.9s
+  ✓ Title:     7 AI Tools To Make $5000/Month YouTube Automation (2026)
   ✓ Tags:      20 tags
-  ✓ Thumbnail: $5,000 FACLESS AI
+  ✓ Thumbnail: $5000 AI AUTOMATION
 
 [2/3] Synthesizing voice...
   ✓ gTTS voice: audio.mp3
@@ -31,9 +30,9 @@ timestamp: 2026-12-22T16:29:43Z
   ✓ Thumbnail: thumbnail.jpg
   ✓ Video assembled: final.mp4
 
-✅ Video ready: 20261222_162839
-   Title:  7 AI Tools To Make $5,000/Month Faceless (2026)
-   Size:   5.4 MB
+✅ Video ready: 20261223_010945
+   Title:  7 AI Tools To Make $5000/Month YouTube Automation (2026)
+   Size:   5.5 MB
 --- upload log ---
   ⚠ Token refresh failed: {
   "error": "invalid_grant",

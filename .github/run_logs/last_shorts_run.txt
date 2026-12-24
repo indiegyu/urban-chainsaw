@@ -1,13 +1,13 @@
 type: shorts
 status: upload_failed
-run: 272
-timestamp: 2026-12-23T20:20:16Z
+run: 273
+timestamp: 2026-12-24T20:23:51Z
 --- shorts log ---
 
 🎬 [Shorts] Generating script...
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 353자 · 0.8s
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 673자 · 0.9s
-  ✓ Title: This Free AI Prints $1,000/Week 🤯 #Shorts
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 362자 · 0.8s
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 650자 · 5.2s
+  ✓ Title: This FREE AI makes $1,000/day on autopilot 🤯 #Shorts
 
 🎙️  [Shorts] Synthesizing voice...
   ✓ gTTS voice
@@ -16,7 +16,7 @@ timestamp: 2026-12-23T20:20:16Z
   ✓ Shorts thumbnail: thumbnail.jpg
   ✓ Shorts video: final.mp4
 
-✅ Shorts ready: 20261223_202002 (1.0 MB)
+✅ Shorts ready: 20261224_202333 (1.0 MB)
 --- upload log ---
   ⚠ Token refresh failed: {
   "error": "invalid_grant",

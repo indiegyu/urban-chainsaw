@@ -1,27 +1,27 @@
 status: upload_failed
 assemble_outcome: success
 upload_outcome: failure
-run: 579
-timestamp: 2026-12-28T00:49:05Z
+run: 580
+timestamp: 2026-12-28T19:45:24Z
 --- assemble log ---
 
 [0/3] Researching trending topics...
 🔍 Researching trending topics...
   ✓ YouTube: 0 trending titles
   ✓ Reddit: 0 hot posts
-  ✓ Google Trends: 0 keywords scored
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 47자 · 0.9s
-  ✅ Topic selected: How I Made $4,832 Using Free AI Tools in 7 Days
-  📊 Trend-selected topic: 'How I Made $4,832 Using Free AI Tools in 7 Days'
+  ✓ Google Trends: 5 keywords scored
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 63자 · 0.8s
+  ✅ Topic selected: Make $5,000/Month With This Faceless AI YouTube Channel in 2026
+  📊 Trend-selected topic: 'Make $5,000/Month With This Faceless AI YouTube Channel in 2'
 
-🎬 Producing video: 'How I Made $4,832 Using Free AI Tools in 7 Days'
+🎬 Producing video: 'Make $5,000/Month With This Faceless AI YouTube Channel in 2026'
 
 [1/3] Generating script...
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 1694자 · 3.1s
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 7710자 · 11.0s
-  ✓ Title:     7 Free AI Tools That Made Me $4,832 in 7 Days (2026)
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 2177자 · 6.9s
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 6862자 · 11.2s
+  ✓ Title:     $5,000/Month Faceless AI YouTube Channel Blueprint (2026)
   ✓ Tags:      20 tags
-  ✓ Thumbnail: $4,832 FREE AI TOOLS
+  ✓ Thumbnail: $5,000 FACELESS AI
 
 [2/3] Synthesizing voice...
   ✓ gTTS voice: audio.mp3
@@ -30,9 +30,9 @@ timestamp: 2026-12-28T00:49:05Z
   ✓ Thumbnail: thumbnail.jpg
   ✓ Video assembled: final.mp4
 
-✅ Video ready: 20261228_004802
-   Title:  7 Free AI Tools That Made Me $4,832 in 7 Days (2026)
-   Size:   5.9 MB
+✅ Video ready: 20261228_194423
+   Title:  $5,000/Month Faceless AI YouTube Channel Blueprint (2026)
+   Size:   5.5 MB
 --- upload log ---
   ⚠ Token refresh failed: {
   "error": "invalid_grant",
@@ -66,8 +66,8 @@ RuntimeError: Failed to initiate upload: 401 {
         "reason": "CREDENTIALS_MISSING",
         "domain": "googleapis.com",
         "metadata": {
-          "method": "youtube.api.v3.V3DataVideoService.Insert",
-          "service": "youtube.googleapis.com"
+          "service": "youtube.googleapis.com",
+          "method": "youtube.api.v3.V3DataVideoService.Insert"
         }
       }
     ]

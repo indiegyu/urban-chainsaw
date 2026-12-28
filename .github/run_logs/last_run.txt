@@ -1,8 +1,8 @@
 status: upload_failed
 assemble_outcome: success
 upload_outcome: failure
-run: 578
-timestamp: 2026-12-27T15:52:25Z
+run: 579
+timestamp: 2026-12-28T00:49:05Z
 --- assemble log ---
 
 [0/3] Researching trending topics...
@@ -10,19 +10,18 @@ timestamp: 2026-12-27T15:52:25Z
   ✓ YouTube: 0 trending titles
   ✓ Reddit: 0 hot posts
   ✓ Google Trends: 0 keywords scored
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 65자 · 2.5s
-  ✅ Topic selected: How I Made $5,432 in 7 Days With This Faceless AI YouTube Channel
-  📊 Trend-selected topic: 'How I Made $5,432 in 7 Days With This Faceless AI YouTube Ch'
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 47자 · 0.9s
+  ✅ Topic selected: How I Made $4,832 Using Free AI Tools in 7 Days
+  📊 Trend-selected topic: 'How I Made $4,832 Using Free AI Tools in 7 Days'
 
-🎬 Producing video: 'How I Made $5,432 in 7 Days With This Faceless AI YouTube Channel'
+🎬 Producing video: 'How I Made $4,832 Using Free AI Tools in 7 Days'
 
 [1/3] Generating script...
-  ⚠ gemini/gemini-3.5-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } → 2초 후 재시도 (1/3)
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 1995자 · 5.3s
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 7105자 · 6.8s
-  ✓ Title:     7 AI Steps to Make $5,432 in 7 Days (Faceless YouTube Guide 2026)
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 1694자 · 3.1s
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 7710자 · 11.0s
+  ✓ Title:     7 Free AI Tools That Made Me $4,832 in 7 Days (2026)
   ✓ Tags:      20 tags
-  ✓ Thumbnail: $5,432 IN 7 DAYS
+  ✓ Thumbnail: $4,832 FREE AI TOOLS
 
 [2/3] Synthesizing voice...
   ✓ gTTS voice: audio.mp3
@@ -31,9 +30,9 @@ timestamp: 2026-12-27T15:52:25Z
   ✓ Thumbnail: thumbnail.jpg
   ✓ Video assembled: final.mp4
 
-✅ Video ready: 20261227_155128
-   Title:  7 AI Steps to Make $5,432 in 7 Days (Faceless YouTube Guide 2026)
-   Size:   5.4 MB
+✅ Video ready: 20261228_004802
+   Title:  7 Free AI Tools That Made Me $4,832 in 7 Days (2026)
+   Size:   5.9 MB
 --- upload log ---
   ⚠ Token refresh failed: {
   "error": "invalid_grant",
@@ -67,8 +66,8 @@ RuntimeError: Failed to initiate upload: 401 {
         "reason": "CREDENTIALS_MISSING",
         "domain": "googleapis.com",
         "metadata": {
-          "service": "youtube.googleapis.com",
-          "method": "youtube.api.v3.V3DataVideoService.Insert"
+          "method": "youtube.api.v3.V3DataVideoService.Insert",
+          "service": "youtube.googleapis.com"
         }
       }
     ]

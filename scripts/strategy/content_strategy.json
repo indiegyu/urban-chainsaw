@@ -3,16 +3,16 @@
   "last_updated": "2026-12-28",
   "version": 41,
   "top_performing_formats": [
+    "The 2026 AI Stack for Solopreneurs: Build a Fully Automated Digital Product Business in 48 Hours",
+    "Stop Using ChatGPT Wrong: 3 Advanced Prompt Frameworks That Built My $5,000/Month Faceless Channel",
+    "I Tested 10 'AI Passive Income' Systems for 30 Days—Here’s the Exact Dollar Amount I Made",
     "Stop Using ChatGPT for Side Hustles: Use This Financial Modeling AI to Find High-Ticket Arbitrage",
     "The 2026 AI Arbitrage Loop: How to Resell Custom LLM Prompts to Local Businesses for $1,000/mo",
     "I Tested 10 Autonomous AI Agents to Make Money (Only 1 Actually Works)",
     "Stop Doing ChatGPT Side Hustles Wrong: 3 Automated Workflows That Actually Print Money",
     "How to Build a Fully Automated Faceless YouTube Channel Using Only Free AI Software in 2026",
     "I Tested 10 'AI Passive Income' Tools for 30 Days (Here's the Exact Dollar Amount I Made)",
-    "The 2026 AI Software Stack That Replaces a 5-Person Marketing Agency (And How to Monetize It)",
-    "Build a $5,000/Month Automated Faceless YouTube Channel Using Only Free AI Tools (Step-by-Step Blueprint)",
-    "I Tested 10 AI 'Make Money' Apps for 30 Days (Exact Revenue Reveal & Which Ones Are Scams)",
-    "Stop Buying Bad Prompts: Build a High-Ticket AI Prompt Engineering Agency from Scratch"
+    "The 2026 AI Software Stack That Replaces a 5-Person Marketing Agency (And How to Monetize It)"
   ],
   "top_performing_topics": [
     "AI tools for passive income",
@@ -172,7 +172,7 @@
       "required_secrets": []
     }
   },
-  "last_expansion": "2026-12-22T13:32:42.402162",
+  "last_expansion": "2026-12-29T14:37:16.288439",
   "total_pipelines": 10,
   "groq_suggested_streams": [
     {
@@ -194,6 +194,10 @@
     {
       "suggestion": "Skool Community / Private Mastermind",
       "date": "2026-12-22T13:32:42.402105"
+    },
+    {
+      "suggestion": "Skool Community / Private Paid Mastermind",
+      "date": "2026-12-29T14:37:16.288384"
     }
   ]
 }

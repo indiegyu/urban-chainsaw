@@ -1,27 +1,27 @@
 status: upload_failed
 assemble_outcome: success
 upload_outcome: failure
-run: 580
-timestamp: 2026-12-28T19:45:24Z
+run: 581
+timestamp: 2026-12-29T03:33:19Z
 --- assemble log ---
 
 [0/3] Researching trending topics...
 🔍 Researching trending topics...
   ✓ YouTube: 0 trending titles
   ✓ Reddit: 0 hot posts
-  ✓ Google Trends: 5 keywords scored
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 63자 · 0.8s
-  ✅ Topic selected: Make $5,000/Month With This Faceless AI YouTube Channel in 2026
-  📊 Trend-selected topic: 'Make $5,000/Month With This Faceless AI YouTube Channel in 2'
+  ✓ Google Trends: 0 keywords scored
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 62자 · 1.8s
+  ✅ Topic selected: Make $1,000/Week With This Faceless AI YouTube Channel in 2024
+  📊 Trend-selected topic: 'Make $1,000/Week With This Faceless AI YouTube Channel in 20'
 
-🎬 Producing video: 'Make $5,000/Month With This Faceless AI YouTube Channel in 2026'
+🎬 Producing video: 'Make $1,000/Week With This Faceless AI YouTube Channel in 2024'
 
 [1/3] Generating script...
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 2177자 · 6.9s
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 6862자 · 11.2s
-  ✓ Title:     $5,000/Month Faceless AI YouTube Channel Blueprint (2026)
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 2219자 · 3.6s
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 7270자 · 6.8s
+  ✓ Title:     7 AI Tools To Make $1,000/Week Faceless (2026)
   ✓ Tags:      20 tags
-  ✓ Thumbnail: $5,000 FACELESS AI
+  ✓ Thumbnail: $1000 WEEK FACELESS AI
 
 [2/3] Synthesizing voice...
   ✓ gTTS voice: audio.mp3
@@ -30,9 +30,9 @@ timestamp: 2026-12-28T19:45:24Z
   ✓ Thumbnail: thumbnail.jpg
   ✓ Video assembled: final.mp4
 
-✅ Video ready: 20261228_194423
-   Title:  $5,000/Month Faceless AI YouTube Channel Blueprint (2026)
-   Size:   5.5 MB
+✅ Video ready: 20261229_033227
+   Title:  7 AI Tools To Make $1,000/Week Faceless (2026)
+   Size:   5.6 MB
 --- upload log ---
   ⚠ Token refresh failed: {
   "error": "invalid_grant",
@@ -66,8 +66,8 @@ RuntimeError: Failed to initiate upload: 401 {
         "reason": "CREDENTIALS_MISSING",
         "domain": "googleapis.com",
         "metadata": {
-          "service": "youtube.googleapis.com",
-          "method": "youtube.api.v3.V3DataVideoService.Insert"
+          "method": "youtube.api.v3.V3DataVideoService.Insert",
+          "service": "youtube.googleapis.com"
         }
       }
     ]

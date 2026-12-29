@@ -1,27 +1,30 @@
 status: upload_failed
 assemble_outcome: success
 upload_outcome: failure
-run: 581
-timestamp: 2026-12-29T03:33:19Z
+run: 582
+timestamp: 2026-12-29T16:58:11Z
 --- assemble log ---
 
 [0/3] Researching trending topics...
 🔍 Researching trending topics...
   ✓ YouTube: 0 trending titles
   ✓ Reddit: 0 hot posts
-  ✓ Google Trends: 0 keywords scored
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 62자 · 1.8s
-  ✅ Topic selected: Make $1,000/Week With This Faceless AI YouTube Channel in 2024
-  📊 Trend-selected topic: 'Make $1,000/Week With This Faceless AI YouTube Channel in 20'
+  ✓ Google Trends: 5 keywords scored
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 66자 · 0.7s
+  ✅ Topic selected: How to Make $5,000/Month With Faceless AI YouTube Channels in 2026
+  📊 Trend-selected topic: 'How to Make $5,000/Month With Faceless AI YouTube Channels i'
 
-🎬 Producing video: 'Make $1,000/Week With This Faceless AI YouTube Channel in 2024'
+🎬 Producing video: 'How to Make $5,000/Month With Faceless AI YouTube Channels in 2026'
 
 [1/3] Generating script...
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 2219자 · 3.6s
-  ⚙ LLM gemini/gemini-3.5-flash-lite · 7270자 · 6.8s
-  ✓ Title:     7 AI Tools To Make $1,000/Week Faceless (2026)
+  ⚠ gemini/gemini-3.5-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } → 2초 후 재시도 (1/3)
+  ⚠ gemini/gemini-3.5-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } → 4초 후 재시도 (2/3)
+  ⚠ gemini/gemini-3.5-flash-lite: 503 서버 오류: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } } → 8초 후 재시도 (3/3)
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 2598자 · 6.1s
+  ⚙ LLM gemini/gemini-3.5-flash-lite · 7020자 · 11.3s
+  ✓ Title:     7 AI Tools To Make $5,000/Month Faceless YouTube Automation (2026
   ✓ Tags:      20 tags
-  ✓ Thumbnail: $1000 WEEK FACELESS AI
+  ✓ Thumbnail: $5000/MO FACELESS AI
 
 [2/3] Synthesizing voice...
   ✓ gTTS voice: audio.mp3
@@ -30,8 +33,8 @@ timestamp: 2026-12-29T03:33:19Z
   ✓ Thumbnail: thumbnail.jpg
   ✓ Video assembled: final.mp4
 
-✅ Video ready: 20261229_033227
-   Title:  7 AI Tools To Make $1,000/Week Faceless (2026)
+✅ Video ready: 20261229_165658
+   Title:  7 AI Tools To Make $5,000/Month Faceless YouTube Automation (2026)
    Size:   5.6 MB
 --- upload log ---
   ⚠ Token refresh failed: {
@@ -66,8 +69,8 @@ RuntimeError: Failed to initiate upload: 401 {
         "reason": "CREDENTIALS_MISSING",
         "domain": "googleapis.com",
         "metadata": {
-          "method": "youtube.api.v3.V3DataVideoService.Insert",
-          "service": "youtube.googleapis.com"
+          "service": "youtube.googleapis.com",
+          "method": "youtube.api.v3.V3DataVideoService.Insert"
         }
       }
     ]
